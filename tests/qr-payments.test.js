@@ -5,8 +5,8 @@ import { randomUUID } from 'node:crypto';
 import bcrypt from 'bcryptjs';
 import sharp from 'sharp';
 import QRCode from 'qrcode';
-import { BinaryBitmap, HybridBinarizer, RGBLuminanceSource, QRCodeReader } from '@zxing/library';
-import { openDatabase } from '../server/db.js';
+import zxing from '@zxing/library';
+const { BinaryBitmap, HybridBinarizer, RGBLuminanceSource, QRCodeReader } = zxing;import { openDatabase } from '../server/db.js';
 import { createApp } from '../server/app.js';
 import { hash } from '../server/auth.js';
 
